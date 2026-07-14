@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de la Nevera</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Lista de la Nevera</h1>
+      <p class="subtitle">Agrega lo que hace falta</p>
+    </header>
+
+    <form id="itemForm" class="form-card">
+      <input type="text" id="itemName" placeholder="Ej: Leche, Huevos, Agua..." required>
+      <input type="text" id="itemQuantity" placeholder="Cantidad (opcional)">
+      <input type="text" id="addedBy" placeholder="Tu nombre">
+      <button type="submit">Agregar a la lista</button>
+    </form>
+
+    <div class="controls">
+      <button id="clearCompleted" class="btn-secondary">Limpiar completados</button>
+      <span id="itemCount" class="item-count">0 items</span>
+    </div>
+
+    <ul id="itemsList" class="items-list"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
