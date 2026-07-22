@@ -1,0 +1,14 @@
+{
+  "name": "familia-nevera",
+  "version": "1.0.0",
+  "description": "Lista de compras familiar para la nevera",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "qr": "node generate-qr.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "qrcode": "^1.5.3"
+  }
+}
